@@ -85,3 +85,6 @@ Update this file after every small task. A checked item means the task has been 
 - Event pytest suite: passed in the build environment.
 - PySide6 GUI launch: not run here; verify on Windows with Python 3.12 and installed dependencies.
 - No recognition or game-control behavior is implemented in Phases 0–1.
+
+- [x] Create main application window with dark theme and sidebar navigation.
+- [x] Add six navigation pages: Home, Mode Selection, Device Setup, Game Selection, Settings, and Help.
