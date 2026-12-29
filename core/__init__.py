@@ -1,0 +1,1 @@
+"""Core application contracts shared across SVM-Gaming modules."""

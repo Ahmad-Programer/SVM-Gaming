@@ -1,0 +1,1 @@
+"""SVM-Gaming config package."""

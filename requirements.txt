@@ -1,0 +1,11 @@
+# SVM-Gaming — Python 3.12 dependencies
+PySide6
+opencv-python
+mediapipe
+vosk
+faster-whisper
+sounddevice
+pynput
+pydirectinput
+pytest
+pyinstaller
